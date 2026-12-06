@@ -8,8 +8,9 @@
 
 <!-- Interactive Contact Badges -->
 <p align="center">
-  <a href="https://byghost.tr"><img src="https://img.shields.io/badge/🌐_OFFICIAL_PORTAL-byghost.tr-00f0ff?style=for-the-badge&logo=google-chrome&logoColor=black&labelColor=0d1117" /></a>
-  <a href="https://linkedin.com/in/byghost-tr"><img src="https://img.shields.io/badge/👔_LINKEDIN-byghost--tr-0077b5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" /></a>
+  <a href="https://byghost.tr/"><img src="https://img.shields.io/badge/🌐_OFFICIAL_PORTAL-byghost.tr-00f0ff?style=for-the-badge&logo=google-chrome&logoColor=black&labelColor=0d1117" /></a>
+  <a href="https://byghost.tr/cve/"><img src="https://img.shields.io/badge/🛡️_CVE_ARCHIVE-CVE--2026--115905-ef4444?style=for-the-badge&logo=securityscorecard&logoColor=white&labelColor=0d1117" /></a>
+  <a href="https://www.linkedin.com/in/byghost-tr/"><img src="https://img.shields.io/badge/👔_LINKEDIN-byghost--tr-0077b5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" /></a>
   <a href="https://github.com/sponsors/ByGh00st"><img src="https://img.shields.io/badge/💖_SPONSOR_RESEARCH-github_sponsors-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=0d1117" /></a>
   <a href="mailto:byghost@proton.me"><img src="https://img.shields.io/badge/🔒_PROTON_MAIL-byghost%40proton.me-6d4aff?style=for-the-badge&logo=protonmail&logoColor=white&labelColor=0d1117" /></a>
   <a href="mailto:cybersecurity@byghost.tr"><img src="https://img.shields.io/badge/🛡️_SECURITY_COMMS-cybersecurity%40byghost.tr-00ff88?style=for-the-badge&logo=gmail&logoColor=black&labelColor=0d1117" /></a>
@@ -93,6 +94,33 @@
 </p>
 
 </div>
+
+---
+
+## 🛡️ SECURITY ADVISORIES (CVE & GHSA) & RESEARCH PUBLICATIONS
+
+Full technical advisory matrix and verification links: **[byghost.tr/cve/](https://byghost.tr/cve/)**
+
+| ID | CVSS | Target | Vulnerability Class / Remediation | Fixed In |
+| :--- | :---: | :--- | :--- | :---: |
+| **[CVE-2026-115905](https://www.cve.org/CVERecord?id=CVE-2026-115905)** / [`GHSA-m665-v7pm-7grj`](https://github.com/zip-rs/zip2/security/advisories/GHSA-m665-v7pm-7grj) | **10.0 Critical** | `zip-rs/zip2` | Parser Differential / Dual-Header Zip Cloaking (CWE-436) + 8.x/7.x/5.x Backports | `v9.0.5` |
+| [`GHSA-gfq6-89vx-q4j7`](https://github.com/zip-rs/zip2/security/advisories/GHSA-gfq6-89vx-q4j7) | **9.3 Critical** | `zip-rs/zip2` | Hardlink Traversal & Arbitrary File Overwrite in `create_outfile` | `v9.2.2` |
+| [`GHSA-cm63-4mhh-887h`](https://github.com/zip-rs/zip2/security/advisories/GHSA-cm63-4mhh-887h) | **9.2 Critical** | `zip-rs/zip2` | AES HMAC Authentication Bypass via `ZipFileReader::read_exact` | `v9.2.2` |
+| [`GHSA-8p9w-4prr-vvqh`](https://github.com/zip-rs/zip2/security/advisories/GHSA-8p9w-4prr-vvqh) | **8.8 High** | `zip-rs/zip2` | O(N²) Quadratic Complexity & Overlapping Files Filter Bypass | `v9.0.3` |
+| [`GHSA-9gvv-6cg2-w8vv`](https://github.com/zip-rs/zip2/security/advisories/GHSA-9gvv-6cg2-w8vv) | **8.5 High** | `zip-rs/zip2` | Path Traversal, Symlink Escapes & Windows NTFS ADS Bypasses | `v9.4.2` |
+| [`GHSA-9fw6-6jvx-cj63`](https://github.com/zip-rs/zip2/security/advisories/GHSA-9fw6-6jvx-cj63) | **8.2 High** | `zip-rs/zip2` | Legacy Decoders Eager Allocation & `Read::take` Limit Bypass | `v9.0.4` |
+| [`GHSA-2fwm-pm8w-697g`](https://github.com/zip-rs/zip2/security/advisories/GHSA-2fwm-pm8w-697g) | **7.5 High** | `zip-rs/zip2` | ZIP64 Extended Information Field Desynchronization | `v9.0.5` |
+| [`GHSA-v59p-pxfc-8xvf`](https://github.com/zip-rs/zip2/security/advisories/GHSA-v59p-pxfc-8xvf) | **7.5 High** | `zip-rs/zip2` | AES Password Verification Timing Side-Channel | `v9.0.5` |
+| [`GHSA-7r34-rm5p-4wjv`](https://github.com/zip-rs/zip2/security/advisories/GHSA-7r34-rm5p-4wjv) | **7.5 High** | `zip-rs/zip2` | Windows NTFS ADS Injection & Mark-of-the-Web (MotW) Bypass | `v9.1.0` |
+| [`GHSA-w2w4-j3wm-rrpp`](https://github.com/zip-rs/zip2/security/advisories/GHSA-w2w4-j3wm-rrpp) | **7.5 High** | `zip-rs/zip2` | EOCD64 Integer Underflow DoS & Multi-Disk Inconsistency | `v9.1.0` |
+| [`GHSA-66qv-gmq4-qcqj`](https://github.com/zip-rs/zip2/security/advisories/GHSA-66qv-gmq4-qcqj) | **7.5 High** | `zip-rs/zip2` | Uncontrolled Recursion in Shrink (LZW) Decoder Stack Overflow | `v9.1.3` |
+| [`GHSA-4963-ggxm-v64x`](https://github.com/zip-rs/zip2/security/advisories/GHSA-4963-ggxm-v64x) | **6.9 Medium** | `zip-rs/zip2` | Zero-Initialized ZipCrypto Header Keystream Leakage | `v9.2.1` |
+| [`GHSA-96h7-q4w5-j25w`](https://github.com/zip-rs/zip2/security/advisories/GHSA-96h7-q4w5-j25w) | **6.9 Medium** | `zip-rs/zip2` | AES-CTR Keystream Reuse & ZipCrypto Timing Leak | `v9.4.2` |
+| [`GHSA-fpwh-q2m5-vfm2`](https://github.com/zip-rs/zip2/security/advisories/GHSA-fpwh-q2m5-vfm2) | **6.5 Medium** | `zip-rs/zip2` | Unicode Path (`0x7075`) Extra Field Verification Bypass | `v9.2.3` |
+
+### 📄 Technical Research Publications
+* **The Evolution of Command-and-Control (C2) Traffic and NDR Blind Spots** — Bilingual technical report (TR/EN) & T1–T20 Blue Team detection catalog.
+  * Publication Page: **[byghost.tr/Projects/c2-ndr/](https://byghost.tr/Projects/c2-ndr/)** · Zenodo DOI: **[10.5281/zenodo.23141650](https://doi.org/10.5281/zenodo.23141650)** · Repo: **[c2-timing-ndr-blindspots](https://github.com/ByGh00st/c2-timing-ndr-blindspots)**
 
 ---
 
