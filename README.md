@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://byghost.tr/">
-    <img src="./assets/banner.svg" alt="ByGh00st — Principal Cyber Security Architect and Zero-Day Researcher" width="100%" />
+    <img src="./assets/banner.svg" alt="ByGh00st — High-Tech Solutions Architect and Cyber Security Specialist" width="100%" />
   </a>
 </p>
 
