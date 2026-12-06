@@ -1,22 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="ByGh00st — Systems and Kernel Security Researcher">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="ByGh00st — Principal Cyber Security Architect and Zero-Day Researcher">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070b14"/>
-      <stop offset="55%" stop-color="#0c1424"/>
-      <stop offset="100%" stop-color="#09111f"/>
+      <stop offset="0%" stop-color="#060a12"/>
+      <stop offset="55%" stop-color="#0b1322"/>
+      <stop offset="100%" stop-color="#080f1d"/>
     </linearGradient>
     <linearGradient id="topLine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#22d3ee" stop-opacity="0.95"/>
-      <stop offset="75%" stop-color="#6366f1" stop-opacity="0.85"/>
+      <stop offset="22%" stop-color="#22d3ee" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#6366f1" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="glowLeft" cx="15%" cy="25%" r="48%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.14"/>
+    <radialGradient id="glowLeft" cx="14%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowRight" cx="88%" cy="75%" r="42%">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.14"/>
+    <radialGradient id="glowRight" cx="88%" cy="76%" r="44%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.15"/>
       <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
@@ -32,44 +32,44 @@
   <rect x="0" y="0" width="1200" height="3" rx="2" fill="url(#topLine)"/>
 
   <!-- Left Identity Block -->
-  <g transform="translate(56, 56)">
-    <rect x="0" y="0" width="292" height="26" rx="4" fill="#0f2336" stroke="#1e4963" stroke-width="1"/>
+  <g transform="translate(54, 52)">
+    <rect x="0" y="0" width="360" height="26" rx="4" fill="#0d2235" stroke="#1f4e6b" stroke-width="1"/>
     <circle cx="15" cy="13" r="4" fill="#22d3ee"/>
-    <text x="28" y="17" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6">BYGHOST SECURITY OPERATIONS</text>
+    <text x="28" y="17" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6">OFFENSIVE &amp; DEFENSIVE ARCHITECTURE</text>
 
     <text x="0" y="84" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.2">BYGH00ST</text>
     <text x="268" y="84" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="600">// BYGHOST</text>
 
-    <text x="0" y="122" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="500">Systems &amp; Kernel Security Engineer · Vulnerability Researcher</text>
-    <text x="0" y="152" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Intel VT-x / KVM  ·  Ring 0 eBPF / XDP  ·  Rust Systems  ·  Binary Forensics</text>
+    <text x="0" y="122" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600">Principal Cyber Security Architect · Zero-Day &amp; Kernel Researcher</text>
+    <text x="0" y="154" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">Hypervisor &amp; Silicon Security · Zero-Day Research · Ring 0 Telemetry · Autonomous Defense</text>
   </g>
 
   <!-- Right Telemetry Panel -->
-  <g transform="translate(765, 38)">
-    <rect width="380" height="194" rx="10" fill="#0b1526" fill-opacity="0.92" stroke="#22384e" stroke-width="1.2"/>
-    <rect width="380" height="32" rx="10" fill="#101f36"/>
-    <rect y="22" width="380" height="10" fill="#101f36"/>
+  <g transform="translate(768, 38)">
+    <rect width="378" height="194" rx="10" fill="#0a1424" fill-opacity="0.94" stroke="#223a52" stroke-width="1.2"/>
+    <rect width="378" height="32" rx="10" fill="#0f1e34"/>
+    <rect y="22" width="378" height="10" fill="#0f1e34"/>
     <circle cx="18" cy="16" r="4.5" fill="#ef4444" fill-opacity="0.85"/>
     <circle cx="34" cy="16" r="4.5" fill="#eab308" fill-opacity="0.85"/>
     <circle cx="50" cy="16" r="4.5" fill="#22c55e" fill-opacity="0.85"/>
-    <text x="70" y="20" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.8">~/advisory-telemetry.status</text>
+    <text x="70" y="20" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.8">~/telemetry/security.status</text>
 
     <text x="20" y="62" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">PRIMARY_CVE</text>
-    <text x="150" y="62" fill="#fca5a5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">CVE-2026-115905 (10.0)</text>
+    <text x="148" y="62" fill="#fca5a5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">CVE-2026-115905 (10.0)</text>
 
-    <line x1="20" y1="76" x2="360" y2="76" stroke="#1b2c40" stroke-width="1"/>
+    <line x1="20" y1="76" x2="358" y2="76" stroke="#1b2c40" stroke-width="1"/>
 
-    <text x="20" y="98" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">UPSTREAM</text>
-    <text x="150" y="98" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">14 GHSA · zip-rs/zip2</text>
+    <text x="20" y="98" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">ADVISORIES</text>
+    <text x="148" y="98" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">14 GHSA · zip-rs/zip2</text>
 
-    <line x1="20" y1="112" x2="360" y2="112" stroke="#1b2c40" stroke-width="1"/>
+    <line x1="20" y1="112" x2="358" y2="112" stroke="#1b2c40" stroke-width="1"/>
 
     <text x="20" y="134" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">PUBLICATION</text>
-    <text x="150" y="134" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">10.5281/zenodo.23141650</text>
+    <text x="148" y="134" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">10.5281/zenodo.23141650</text>
 
-    <line x1="20" y1="148" x2="360" y2="148" stroke="#1b2c40" stroke-width="1"/>
+    <line x1="20" y1="148" x2="358" y2="148" stroke="#1b2c40" stroke-width="1"/>
 
     <text x="20" y="172" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">PORTAL</text>
-    <text x="150" y="172" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">https://byghost.tr/cve/</text>
+    <text x="148" y="172" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">https://byghost.tr/cve/</text>
   </g>
 </svg>
