@@ -5,13 +5,13 @@
 </p>
 
 <p align="center">
-  <a href="https://byghost.tr/"><img src="https://img.shields.io/badge/PORTAL-byghost.tr-0d1526?style=flat-square&logo=googlechrome&logoColor=22d3ee&labelColor=080e1a" alt="Portal" /></a>
-  <a href="https://byghost.tr/cve/"><img src="https://img.shields.io/badge/CVE_ARCHIVE-CVE--2026--115905-0d1526?style=flat-square&logo=kalilinux&logoColor=f87171&labelColor=080e1a" alt="CVE Archive" /></a>
-  <a href="https://byghost.tr/Projects/"><img src="https://img.shields.io/badge/PROJECTS-architecture-0d1526?style=flat-square&logo=gnubash&logoColor=22d3ee&labelColor=080e1a" alt="Projects" /></a>
-  <a href="https://byghost.tr/Projects/c2-ndr/"><img src="https://img.shields.io/badge/PUBLICATION-zenodo_doi-0d1526?style=flat-square&logo=zenodo&logoColor=818cf8&labelColor=080e1a" alt="Publication" /></a>
-  <a href="https://www.linkedin.com/in/byghost-tr/"><img src="https://img.shields.io/badge/LINKEDIN-byghost--tr-0d1526?style=flat-square&logo=linkedin&logoColor=38bdf8&labelColor=080e1a" alt="LinkedIn" /></a>
-  <a href="https://github.com/sponsors/ByGh00st"><img src="https://img.shields.io/badge/SPONSOR-research-0d1526?style=flat-square&logo=githubsponsors&logoColor=f472b6&labelColor=080e1a" alt="Sponsor" /></a>
-  <a href="mailto:cybersecurity@byghost.tr"><img src="https://img.shields.io/badge/COMMS-security-0d1526?style=flat-square&logo=protonmail&logoColor=34d399&labelColor=080e1a" alt="Security Comms" /></a>
+  <a href="https://byghost.tr/"><strong>Portal</strong></a> &nbsp;·&nbsp;
+  <a href="https://byghost.tr/cve/"><strong>CVE &amp; GHSA Archive</strong></a> &nbsp;·&nbsp;
+  <a href="https://byghost.tr/Projects/"><strong>Projects</strong></a> &nbsp;·&nbsp;
+  <a href="https://byghost.tr/Projects/c2-ndr/"><strong>C2/NDR Publication</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/byghost-tr/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/sponsors/ByGh00st"><strong>Sponsor</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:cybersecurity@byghost.tr"><strong>Security Comms</strong></a>
 </p>
 
 <p align="center">
@@ -22,36 +22,16 @@
 
 ---
 
-### Core Architecture & Research Matrix
+### Core Architecture & Security Domains
 
 <p align="center">
-  <img src="./assets/domains.svg" alt="High-Assurance Cyber Architecture Matrix" width="100%" />
+  <img src="./assets/domains.svg" alt="Core Architecture and Cyber Security Domains" width="100%" />
 </p>
 
----
-
-### High-Assurance Stack & Tactical Toolchain
+### Engineering & Security Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Kali_Linux-0d1526?style=flat-square&logo=kalilinux&logoColor=22d3ee" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Linux_Kernel-0d1526?style=flat-square&logo=linux&logoColor=e2e8f0" alt="Linux Kernel" />
-  <img src="https://img.shields.io/badge/Intel_VT--x_%2F_KVM-0d1526?style=flat-square&logo=intel&logoColor=38bdf8" alt="Intel VT-x / KVM" />
-  <img src="https://img.shields.io/badge/eBPF_%2F_XDP_%2F_LSM-0d1526?style=flat-square&logo=ebpf&logoColor=22d3ee" alt="eBPF / XDP / LSM" />
-  <img src="https://img.shields.io/badge/Rust-0d1526?style=flat-square&logo=rust&logoColor=fb923c" alt="Rust" />
-  <img src="https://img.shields.io/badge/C_%2F_C++20-0d1526?style=flat-square&logo=cplusplus&logoColor=38bdf8" alt="C / C++20" />
-  <img src="https://img.shields.io/badge/x86__64_%2F_ARM64-0d1526?style=flat-square&logo=assemblyscript&logoColor=e2e8f0" alt="x86_64 / ARM64" />
-  <img src="https://img.shields.io/badge/Go-0d1526?style=flat-square&logo=go&logoColor=22d3ee" alt="Go" />
-  <img src="https://img.shields.io/badge/Python-0d1526?style=flat-square&logo=python&logoColor=60a5fa" alt="Python" />
-  <br/>
-  <img src="https://img.shields.io/badge/Ghidra_%2F_IDA_Pro-0d1526?style=flat-square&logo=ghostery&logoColor=f87171" alt="Ghidra / IDA Pro" />
-  <img src="https://img.shields.io/badge/Unicorn_%2F_Capstone-0d1526?style=flat-square&logo=gnubash&logoColor=fb923c" alt="Unicorn / Capstone" />
-  <img src="https://img.shields.io/badge/YARA--X-0d1526?style=flat-square&logo=virustotal&logoColor=f87171" alt="YARA-X" />
-  <img src="https://img.shields.io/badge/Wireshark-0d1526?style=flat-square&logo=wireshark&logoColor=38bdf8" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Burp_Suite-0d1526?style=flat-square&logo=burpsuite&logoColor=fb923c" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Metasploit-0d1526?style=flat-square&logo=metasploit&logoColor=38bdf8" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/WireGuard-0d1526?style=flat-square&logo=wireguard&logoColor=f87171" alt="WireGuard" />
-  <img src="https://img.shields.io/badge/Tor_TransProxy-0d1526?style=flat-square&logo=torproject&logoColor=c084fc" alt="Tor" />
-  <img src="https://img.shields.io/badge/Windows_ETW--TI-0d1526?style=flat-square&logo=windows&logoColor=38bdf8" alt="Windows ETW-TI" />
+  <img src="./assets/stack.svg" alt="Systems, Offensive Security, and Cryptography Toolchain" width="100%" />
 </p>
 
 ---
