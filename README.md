@@ -23,31 +23,46 @@
 
 ---
 
-## ⚡ CORE TECHNICAL EXPERTISE & ARCHITECTURAL DOMAINS
+## CORE ARCHITECTURE & SECURITY DOMAINS
 
-### 🧬 1. Hardware-Assisted Virtualization & Hypervisor Security
-* **Intel VT-x / AMD-V (VMX Root Mode)**: Bare-metal hypervisor execution, Extended Page Table (EPT) memory page integrity verification, and nested page table escape analysis.
-* **KVM API & Micro-VM Sandboxing**: Direct Linux KVM interfaces for independent VM/vCPU lifecycle management, hardware IOMMU isolation, and `<5ms` warm-VM ephemeral quarantine.
-* **Low-Level Introspection**: OS scheduler DKOM tracking, LSTAR MSR proxying for direct syscall interception, and RDTSC clock synchronization.
-
-### 🛡️ 2. Ring 0 Kernel Security & eBPF Telemetry Pipelines
-* **Linux Kernel Internals & LSM**: Synchronous process execution interception via Linux Security Modules (LSM) and tamper-resistant eBPF security hooks (TC, XDP, LSM).
-* **Line-Rate Packet Mitigation**: Sub-microsecond L2/L3/L4 packet filtering at the NIC driver layer (eBPF/XDP) with zero-copy BPF ring buffers.
-* **Hardware Execution Telemetry**: CPU PMU 32-slot LBR (Last Branch Record) for hardware-level ROP/JOP exploitation detection.
-
-### 🔍 3. Binary Forensics, CPU Emulation & Reverse Engineering
-* **Binary Parser & Emulation**: Structural parsing of PE, ELF, and Mach-O binaries with CPU-level code emulation using Unicorn Engine & Capstone disassembler.
-* **Telemetry Analysis**: Real-time Windows ETW / ETWTI kernel event mapping directly into the MITRE ATT&CK matrix.
-* **Signature & Memory Scanning**: Dynamic and static memory inspection engines powered by YARA-X.
-
-### 🌐 4. Low-Level Network Protocol & Cryptographic Camouflage
-* **Zero-Allocation Raw Sockets**: Packet crafting engines with manual TCP checksum/sequence verification and strict state-machine auditing.
-* **TLS & Protocol Camouflage**: Real-time JA3/JA3S/JA4 TLS fingerprint synthesis, RFC 8701 GREASE injection, and HTTP/2 HPACK compression auditing.
-* **Identity Protocol Auditing**: Enterprise authentication security boundary analysis across Active Directory, Kerberos, NTLM, and DNSSEC.
-
-### 📱 5. Mobile Security & Native RASP Engineering
-* **Android NDK (C++20)**: Hardware Abstraction Layer (HAL) security controls with zero-GC native memory safety.
-* **Runtime Application Self-Protection (RASP)**: Anti-debugging, memory tampering countermeasures, dynamic hook detection, and hardware-backed DRM integration.
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <strong><code>01</code> &nbsp;Hypervisor &amp; Virtualization</strong><br/>
+      <sub><code>Intel VT-x</code> · <code>AMD-V</code> · <code>Linux KVM</code> · <code>IOMMU</code></sub><br/><br/>
+      Bare-metal VMX execution, Extended Page Table (EPT) memory integrity, <code>&lt;5ms</code> ephemeral micro-VM sandboxing, and LSTAR MSR / DKOM introspection.
+    </td>
+    <td width="50%" valign="top">
+      <strong><code>02</code> &nbsp;Ring 0 Kernel &amp; eBPF Defense</strong><br/>
+      <sub><code>eBPF / XDP</code> · <code>Linux LSM</code> · <code>Netlink</code> · <code>PMU LBR</code></sub><br/><br/>
+      Line-rate NIC-layer packet mitigation with zero-copy BPF ring buffers, synchronous LSM execution hooks, and hardware-level ROP/JOP telemetry.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><code>03</code> &nbsp;Offensive Research &amp; Remediation</strong><br/>
+      <sub><code>CVE-2026-115905</code> · <code>Red Teaming</code> · <code>VAPT</code> · <code>Rust / C</code></sub><br/><br/>
+      Parser differentials, cryptographic &amp; memory safety audits, adversary simulation, and upstream security patch engineering across production ecosystems.
+    </td>
+    <td width="50%" valign="top">
+      <strong><code>04</code> &nbsp;Binary Forensics &amp; Emulation</strong><br/>
+      <sub><code>Unicorn</code> · <code>Capstone</code> · <code>YARA-X</code> · <code>ETW-TI</code></sub><br/><br/>
+      PE, ELF, and Mach-O disassembly, CPU-level binary emulation, dynamic memory signature scanning, and Windows ETW-TI mapping to MITRE ATT&amp;CK.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><code>05</code> &nbsp;Network Protocols &amp; Cryptography</strong><br/>
+      <sub><code>Raw Sockets</code> · <code>TLS JA3/JA4</code> · <code>NDR</code> · <code>Kerberos</code></sub><br/><br/>
+      Zero-allocation L2–L7 packet crafting, RFC 8701 GREASE &amp; TLS fingerprint synthesis, C2 timing / NDR correlation, and Active Directory / DNSSEC audits.
+    </td>
+    <td width="50%" valign="top">
+      <strong><code>06</code> &nbsp;Enterprise Systems &amp; Native RASP</strong><br/>
+      <sub><code>DevSecOps</code> · <code>Android NDK C++20</code> · <code>TPM 2.0</code></sub><br/><br/>
+      High-availability enterprise architecture, hardware-backed protection, zero-GC native RASP anti-debugging, hook detection, and RAM pinning.
+    </td>
+  </tr>
+</table>
 
 ---
 
