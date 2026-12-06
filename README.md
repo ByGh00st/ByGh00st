@@ -4,29 +4,50 @@
   </a>
 </p>
 
+<!-- Interactive Contact Badges -->
 <p align="center">
-  <a href="https://byghost.tr/"><img src="./assets/btn-portal.svg" alt="Portal" height="34" /></a>&nbsp;
-  <a href="https://byghost.tr/cve/"><img src="./assets/btn-cve.svg" alt="CVE Archive" height="34" /></a>&nbsp;
-  <a href="https://byghost.tr/Projects/"><img src="./assets/btn-projects.svg" alt="Projects" height="34" /></a>&nbsp;
-  <a href="https://byghost.tr/Projects/c2-ndr/"><img src="./assets/btn-paper.svg" alt="Publication" height="34" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/byghost-tr/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="34" /></a>&nbsp;
-  <a href="https://github.com/sponsors/ByGh00st"><img src="./assets/btn-sponsor.svg" alt="Sponsor" height="34" /></a>&nbsp;
-  <a href="mailto:cybersecurity@byghost.tr"><img src="./assets/btn-comms.svg" alt="Security Comms" height="34" /></a>
+  <a href="https://byghost.tr/"><img src="https://img.shields.io/badge/🌐_OFFICIAL_PORTAL-byghost.tr-00f0ff?style=for-the-badge&logo=google-chrome&logoColor=black&labelColor=0d1117" alt="Official Portal" /></a>
+  <a href="https://byghost.tr/cve/"><img src="https://img.shields.io/badge/🛡️_CVE_ARCHIVE-CVE--2026--115905-ef4444?style=for-the-badge&logo=kalilinux&logoColor=white&labelColor=0d1117" alt="CVE Archive" /></a>
+  <a href="https://www.linkedin.com/in/byghost-tr/"><img src="https://img.shields.io/badge/👔_LINKEDIN-byghost--tr-0077b5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
+  <a href="https://github.com/sponsors/ByGh00st"><img src="https://img.shields.io/badge/💖_SPONSOR_RESEARCH-github_sponsors-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=0d1117" alt="Sponsor Research" /></a>
+  <a href="mailto:byghost@proton.me"><img src="https://img.shields.io/badge/🔒_PROTON_MAIL-byghost%40proton.me-6d4aff?style=for-the-badge&logo=protonmail&logoColor=white&labelColor=0d1117" alt="Proton Mail" /></a>
+  <a href="mailto:cybersecurity@byghost.tr"><img src="https://img.shields.io/badge/🛡️_SECURITY_COMMS-cybersecurity%40byghost.tr-00ff88?style=for-the-badge&logo=gmail&logoColor=black&labelColor=0d1117" alt="Security Comms" /></a>
 </p>
 
+<!-- 3 Individually Clickable Impact Cards -->
 <p align="center">
-  <a href="https://byghost.tr/cve/">
-    <img src="./assets/metrics-v2.svg" alt="CVE-2026-115905, 14 Upstream GHSA Advisories, Zenodo DOI Research" width="100%" />
-  </a>
+  <a href="https://www.cve.org/CVERecord?id=CVE-2026-115905"><img src="./assets/card-cve.svg" alt="CVE-2026-115905 (CVSS 10.0)" width="32%" /></a>
+  <a href="https://byghost.tr/cve/"><img src="./assets/card-ghsa.svg" alt="14 GHSA Advisories" width="32%" /></a>
+  <a href="https://byghost.tr/Projects/c2-ndr/"><img src="./assets/card-zenodo.svg" alt="Zenodo DOI v1.0 Publication" width="32%" /></a>
 </p>
 
 ---
 
-### Core Architecture & Security Domains
+## ⚡ CORE TECHNICAL EXPERTISE & ARCHITECTURAL DOMAINS
 
-<p align="center">
-  <img src="./assets/matrix-v2.svg" alt="Core Architecture and Cyber Security Domains" width="100%" />
-</p>
+### 🧬 1. Hardware-Assisted Virtualization & Hypervisor Security
+* **Intel VT-x / AMD-V (VMX Root Mode)**: Bare-metal hypervisor execution, Extended Page Table (EPT) memory page integrity verification, and nested page table escape analysis.
+* **KVM API & Micro-VM Sandboxing**: Direct Linux KVM interfaces for independent VM/vCPU lifecycle management, hardware IOMMU isolation, and `<5ms` warm-VM ephemeral quarantine.
+* **Low-Level Introspection**: OS scheduler DKOM tracking, LSTAR MSR proxying for direct syscall interception, and RDTSC clock synchronization.
+
+### 🛡️ 2. Ring 0 Kernel Security & eBPF Telemetry Pipelines
+* **Linux Kernel Internals & LSM**: Synchronous process execution interception via Linux Security Modules (LSM) and tamper-resistant eBPF security hooks (TC, XDP, LSM).
+* **Line-Rate Packet Mitigation**: Sub-microsecond L2/L3/L4 packet filtering at the NIC driver layer (eBPF/XDP) with zero-copy BPF ring buffers.
+* **Hardware Execution Telemetry**: CPU PMU 32-slot LBR (Last Branch Record) for hardware-level ROP/JOP exploitation detection.
+
+### 🔍 3. Binary Forensics, CPU Emulation & Reverse Engineering
+* **Binary Parser & Emulation**: Structural parsing of PE, ELF, and Mach-O binaries with CPU-level code emulation using Unicorn Engine & Capstone disassembler.
+* **Telemetry Analysis**: Real-time Windows ETW / ETWTI kernel event mapping directly into the MITRE ATT&CK matrix.
+* **Signature & Memory Scanning**: Dynamic and static memory inspection engines powered by YARA-X.
+
+### 🌐 4. Low-Level Network Protocol & Cryptographic Camouflage
+* **Zero-Allocation Raw Sockets**: Packet crafting engines with manual TCP checksum/sequence verification and strict state-machine auditing.
+* **TLS & Protocol Camouflage**: Real-time JA3/JA3S/JA4 TLS fingerprint synthesis, RFC 8701 GREASE injection, and HTTP/2 HPACK compression auditing.
+* **Identity Protocol Auditing**: Enterprise authentication security boundary analysis across Active Directory, Kerberos, NTLM, and DNSSEC.
+
+### 📱 5. Mobile Security & Native RASP Engineering
+* **Android NDK (C++20)**: Hardware Abstraction Layer (HAL) security controls with zero-GC native memory safety.
+* **Runtime Application Self-Protection (RASP)**: Anti-debugging, memory tampering countermeasures, dynamic hook detection, and hardware-backed DRM integration.
 
 ---
 
@@ -80,7 +101,7 @@
 
 ---
 
-## Security Advisories (CVE & GHSA) & Publications
+## 🛡️ SECURITY ADVISORIES (CVE & GHSA) & PUBLICATIONS
 
 Complete verification ledger, CWE mapping, and release notes: **[byghost.tr/cve/](https://byghost.tr/cve/)**
 
@@ -101,11 +122,11 @@ Complete verification ledger, CWE mapping, and release notes: **[byghost.tr/cve/
 | [`GHSA-96h7-q4w5-j25w`](https://github.com/zip-rs/zip2/security/advisories/GHSA-96h7-q4w5-j25w) | `6.9` Medium | `zip-rs/zip2` | AES-CTR Keystream Reuse & ZipCrypto Timing Leak | `v9.4.2` |
 | [`GHSA-fpwh-q2m5-vfm2`](https://github.com/zip-rs/zip2/security/advisories/GHSA-fpwh-q2m5-vfm2) | `6.5` Medium | `zip-rs/zip2` | Unicode Path (`0x7075`) Extra Field Verification Bypass | `v9.2.3` |
 
-### Technical Publication
+### 📄 Technical Publication
 - **The Evolution of Command-and-Control (C2) Traffic and NDR Blind Spots: Advanced Blue Team Tactics Against Shaped Timing Dynamics**
   - Publication: [byghost.tr/Projects/c2-ndr/](https://byghost.tr/Projects/c2-ndr/) · Zenodo DOI: [10.5281/zenodo.23141650](https://doi.org/10.5281/zenodo.23141650) · Repository: [c2-timing-ndr-blindspots](https://github.com/ByGh00st/c2-timing-ndr-blindspots)
 
-### Coordinated Vulnerability Disclosure
+### 🔒 Coordinated Vulnerability Disclosure
 - Security Policy: [byghost.tr/.well-known/security.txt](https://byghost.tr/.well-known/security.txt) · Direct Comms: `cybersecurity@byghost.tr` · Proton: `byghost@proton.me`
 
 ---

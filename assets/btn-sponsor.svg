@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="146" height="34" viewBox="0 0 146 34" role="img" aria-label="SPONSOR">
-  <rect x="0.6" y="0.6" width="144.8" height="32.8" rx="7" fill="#0c1421" stroke="#1e2f42" stroke-width="1.2"/>
-  <circle cx="14" cy="17" r="3" fill="#22d3ee"/>
-  <text x="24" y="21" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">SPONSOR</text>
-  <text x="134" y="21" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">github</text>
-</svg>
