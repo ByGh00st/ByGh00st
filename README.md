@@ -1,22 +1,22 @@
 <p align="center">
   <a href="https://byghost.tr/">
-    <img src="./assets/banner.svg" alt="ByGh00st — High-Tech Solutions Architect and Cyber Security Specialist" width="100%" />
+    <img src="./assets/header-v2.svg" alt="ByGh00st — High-Tech Solutions Architect and Cyber Security Specialist" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://byghost.tr/"><strong>Portal</strong></a> &nbsp;·&nbsp;
-  <a href="https://byghost.tr/cve/"><strong>CVE &amp; GHSA Archive</strong></a> &nbsp;·&nbsp;
-  <a href="https://byghost.tr/Projects/"><strong>Projects</strong></a> &nbsp;·&nbsp;
-  <a href="https://byghost.tr/Projects/c2-ndr/"><strong>C2/NDR Publication</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/byghost-tr/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/sponsors/ByGh00st"><strong>Sponsor</strong></a> &nbsp;·&nbsp;
-  <a href="mailto:cybersecurity@byghost.tr"><strong>Security Comms</strong></a>
+  <a href="https://byghost.tr/"><img src="./assets/btn-portal.svg" alt="Portal" height="34" /></a>&nbsp;
+  <a href="https://byghost.tr/cve/"><img src="./assets/btn-cve.svg" alt="CVE Archive" height="34" /></a>&nbsp;
+  <a href="https://byghost.tr/Projects/"><img src="./assets/btn-projects.svg" alt="Projects" height="34" /></a>&nbsp;
+  <a href="https://byghost.tr/Projects/c2-ndr/"><img src="./assets/btn-paper.svg" alt="Publication" height="34" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/byghost-tr/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="34" /></a>&nbsp;
+  <a href="https://github.com/sponsors/ByGh00st"><img src="./assets/btn-sponsor.svg" alt="Sponsor" height="34" /></a>&nbsp;
+  <a href="mailto:cybersecurity@byghost.tr"><img src="./assets/btn-comms.svg" alt="Security Comms" height="34" /></a>
 </p>
 
 <p align="center">
   <a href="https://byghost.tr/cve/">
-    <img src="./assets/impact.svg" alt="CVE-2026-115905, 14 Upstream GHSA Advisories, Zenodo DOI Research" width="100%" />
+    <img src="./assets/metrics-v2.svg" alt="CVE-2026-115905, 14 Upstream GHSA Advisories, Zenodo DOI Research" width="100%" />
   </a>
 </p>
 
@@ -25,13 +25,13 @@
 ### Core Architecture & Security Domains
 
 <p align="center">
-  <img src="./assets/domains.svg" alt="Core Architecture and Cyber Security Domains" width="100%" />
+  <img src="./assets/matrix-v2.svg" alt="Core Architecture and Cyber Security Domains" width="100%" />
 </p>
 
 ### Engineering & Security Stack
 
 <p align="center">
-  <img src="./assets/stack.svg" alt="Systems, Offensive Security, and Cryptography Toolchain" width="100%" />
+  <img src="./assets/toolchain-v2.svg" alt="Systems, Offensive Security, and Cryptography Toolchain" width="100%" />
 </p>
 
 ---
