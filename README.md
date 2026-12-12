@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://byghost.tr/">
-    <img src="./assets/header-v2.svg" alt="ByGh00st — High-Tech Solutions Architect and Cyber Security Specialist" width="100%" />
+    <img src="./assets/header-v3.svg" alt="ByGh00st — High-Tech Solutions Architect and Cyber Security Specialist" width="100%" />
   </a>
 </p>
 
@@ -17,7 +17,7 @@
 <!-- 3 Individually Clickable Impact Cards -->
 <p align="center">
   <a href="https://www.cve.org/CVERecord?id=CVE-2026-115905"><img src="./assets/card-cve.svg" alt="CVE-2026-115905 (CVSS 10.0)" width="32%" /></a>
-  <a href="https://byghost.tr/cve/"><img src="./assets/card-ghsa.svg" alt="14 GHSA Advisories" width="32%" /></a>
+  <a href="https://byghost.tr/cve/"><img src="./assets/card-ghsa-v2.svg" alt="15 GHSA Advisories" width="32%" /></a>
   <a href="https://byghost.tr/Projects/c2-ndr/"><img src="./assets/card-zenodo.svg" alt="Zenodo DOI v1.0 Publication" width="32%" /></a>
 </p>
 
@@ -52,7 +52,7 @@
 <p>
   <img src="https://img.shields.io/badge/OFFENSIVE-0d1117?style=flat-square&logo=kalilinux&logoColor=ef4444" alt="Offensive" />
   <img src="https://img.shields.io/badge/VULNERABILITY_RESEARCH_%26_RED_TEAM-b91c1c?style=flat-square" alt="Vulnerability Research and Red Team" />
-  <img src="https://img.shields.io/badge/CVE--2026--115905_%7C_14_GHSA-162235?style=flat-square" alt="CVE-2026-115905" />
+  <img src="https://img.shields.io/badge/CVE--2026--115905_%7C_15_GHSA-162235?style=flat-square" alt="CVE-2026-115905" />
 </p>
 
 - **Vulnerability Discovery & Remediation:** Parser differentials, cryptographic verification flaws, memory corruption auditing, and upstream core patch engineering (`zip-rs/zip2`).
@@ -154,6 +154,7 @@ Complete verification ledger, CWE mapping, and release notes: **[byghost.tr/cve/
 | [`GHSA-gfq6-89vx-q4j7`](https://github.com/zip-rs/zip2/security/advisories/GHSA-gfq6-89vx-q4j7) | `9.3` Critical | `zip-rs/zip2` | Hardlink Traversal & Arbitrary File Overwrite in `create_outfile` | `v9.2.2` |
 | [`GHSA-cm63-4mhh-887h`](https://github.com/zip-rs/zip2/security/advisories/GHSA-cm63-4mhh-887h) | `9.2` Critical | `zip-rs/zip2` | AES HMAC Authentication Bypass via `ZipFileReader::read_exact` | `v9.2.2` |
 | [`GHSA-8p9w-4prr-vvqh`](https://github.com/zip-rs/zip2/security/advisories/GHSA-8p9w-4prr-vvqh) | `8.8` High | `zip-rs/zip2` | O(N²) Quadratic Complexity & Overlapping Files Filter Bypass | `v9.0.3` |
+| [`GHSA-x8fh-wpvh-5g8w`](https://github.com/zip-rs/zip2/security/advisories/GHSA-x8fh-wpvh-5g8w) | `8.7` High | `zip-rs/zip2` | Duplicate & Stale Extra Fields (`0x7075` / `0x0001`) Header Consistency & Rename Bypass (`CWE-345`, `CWE-436`) | `v9.9.0` |
 | [`GHSA-9gvv-6cg2-w8vv`](https://github.com/zip-rs/zip2/security/advisories/GHSA-9gvv-6cg2-w8vv) | `8.5` High | `zip-rs/zip2` | Path Traversal, Symlink Escapes & Windows NTFS ADS Bypasses | `v9.4.2` |
 | [`GHSA-9fw6-6jvx-cj63`](https://github.com/zip-rs/zip2/security/advisories/GHSA-9fw6-6jvx-cj63) | `8.2` High | `zip-rs/zip2` | Legacy Decoders Eager Allocation & `Read::take` Limit Bypass | `v9.0.4` |
 | [`GHSA-2fwm-pm8w-697g`](https://github.com/zip-rs/zip2/security/advisories/GHSA-2fwm-pm8w-697g) | `7.5` High | `zip-rs/zip2` | ZIP64 Extended Information Field Desynchronization | `v9.0.5` |

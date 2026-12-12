@@ -55,7 +55,7 @@
     <line x1="20" y1="75" x2="356" y2="75" stroke="#172334" stroke-width="1"/>
 
     <text x="20" y="97" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">ADVISORIES</text>
-    <text x="144" y="97" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">14 GHSA · zip-rs/zip2</text>
+    <text x="144" y="97" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">15 GHSA · zip-rs/zip2</text>
 
     <line x1="20" y1="111" x2="356" y2="111" stroke="#172334" stroke-width="1"/>
 
